@@ -1,0 +1,238 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #0b1020;
+    color: #f1f5f9;
+
+    font-family: 'Inter', sans-serif;
+    text-align: center;
+
+    padding: 20px;
+}
+
+/* Main wrapper */
+
+.game-wrapper {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Header */
+
+.header {
+    margin-bottom: 35px;
+}
+
+.tagline {
+    color: #818cf8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    color: #7d3cd6;
+}
+
+h1 span {
+    color: #818cf8;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Game card */
+
+.game-card {
+    background: #141b2d;
+    border: 1px solid #29334b;
+    border-radius: 24px;
+
+    padding: 30px 20px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Game info */
+
+.game-info {
+    margin-bottom: 25px;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 18px;
+}
+
+.status-dot {
+    height: 7px;
+    width: 7px;
+    border-radius: 50%;
+    background: #4ade80;
+    box-shadow: 0 0 10px #4ade80;
+}
+
+h2 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #e2e8f0;
+    line-height: 1.5;
+}
+
+/* Simon buttons */
+
+.btn_container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+}
+
+.btn {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+
+    border-radius: 22px;
+    border: 3px solid rgba(255, 255, 255, 0.08);
+
+    cursor: pointer;
+
+    transition: all 0.15s ease;
+
+    outline: none;
+}
+
+/* Individual colors */
+
+.green {
+    background: #167b58;
+    box-shadow: 0 5px 0 #0b4935;
+}
+
+.red {
+    background: #a83245;
+    box-shadow: 0 5px 0 #671d2a;
+}
+
+.yellow {
+    background: #b38b26;
+    box-shadow: 0 5px 0 #715617;
+}
+
+.blue {
+    background: #354fbd;
+    box-shadow: 0 5px 0 #202f73;
+}
+
+/* Computer flash */
+
+.flash {
+    background: #ffffff !important;
+    box-shadow: 0 0 35px rgba(255, 255, 255, 0.8);
+    transform: scale(0.96);
+}
+
+/* User flash */
+
+.userflash {
+    filter: brightness(1.8);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.35);
+    transform: scale(0.96);
+}
+
+/* Hover effect */
+
+.btn:hover {
+    filter: brightness(1.2);
+    transform: translateY(-3px);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Bottom hint */
+
+.game-hint {
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-top: 28px;
+}
+
+.game-hint span {
+    color: #818cf8;
+    font-size: 15px;
+    margin-right: 5px;
+}
+
+/* Footer */
+
+footer {
+    color: #475569;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-top: 28px;
+}
+
+footer span {
+    color: #818cf8;
+    margin: 0 5px;
+}
+
+/* Responsive design */
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .game-card {
+        padding: 25px 16px;
+    }
+
+    .btn_container {
+        gap: 12px;
+    }
+
+    .btn {
+        border-radius: 17px;
+    }
+
+    h2 {
+        font-size: 15px;
+    }
+}
